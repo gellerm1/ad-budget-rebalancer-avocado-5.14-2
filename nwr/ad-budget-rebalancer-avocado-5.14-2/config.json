@@ -1,0 +1,48 @@
+{
+  "dv360": {
+    "advertiser_id": "123456789",
+    "partner_id": "987654",
+    "user_id": "dv360_user@example.com",
+    "auth_type": "oauth2",
+    "credentials_path": "./secrets/dv360_oauth.json",
+    "api_version": "v3",
+    "api_scopes": [
+      "https://www.googleapis.com/auth/display-video",
+      "https://www.googleapis.com/auth/doubleclickbidmanager"
+    ],
+    "rate_limit_qps": 10,
+    "timeout_seconds": 30
+  },
+  "amazon_dsp": {
+    "advertiser_id": "AMZ-ADV-001",
+    "profile_id": "123456",
+    "user_id": "amazon_user@example.com",
+    "auth_type": "oauth2",
+    "credentials_path": "./secrets/amazon_oauth.json",
+    "api_endpoint": "https://advertising-api.amazon.com",
+    "api_version": "v2",
+    "region": "NA",
+    "rate_limit_qps": 5,
+    "timeout_seconds": 30
+  },
+  "rebalancer": {
+    "dry_run": false,
+    "enable_cross_dsp_rebalance": true,
+    "min_line_item_budget": 50.0,
+    "min_budget_pct": 0.05,
+    "max_budget_shift_pct": 0.5,
+    "smoothing_alpha": 0.7,
+    "epsilon_equal_performance": 0.02
+  },
+  "scheduling": {
+    "enabled": true,
+    "daily_run_time": "18:00",
+    "timezone": "America/New_York",
+    "run_on_weekends": true,
+    "run_on_holidays": true
+  },
+  "logging": {
+    "level": "INFO",
+    "file": "./logs/rebalancer.log"
+  }
+}
